@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #371c6d, #2f5562, #2c5364);
+    /* /* background-color: rgba(117, 208, 146, 0.751); */
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #4da6ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4da6ff;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 120px;
+}
+
+.photo {
+    height: 220px;
+    width: 190px;
+    margin: 0 auto;
+    background-image: url("Mouni.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 4px solid #4da6ff;
+    box-shadow: 0 0 25px #4da6ff;
+    padding: auto;
+}
+
+.hero h1 {
+    margin-top: 20px;
+    font-size: 40px;
+    color: #4da6ff;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 2px solid #4da6ff;
+    border-radius: 5px;
+    color: #4da6ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4dff94;
+    color: black;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #4da6ff;
+}
+
+.center-text {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    gap: 10px;
+}
+
+.card-container {
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 380px);
+    /* gap: 50px; */
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #4da6ff;
+    transition: 0.5s;
+    border-style: groove;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    transform: scale(1.2);
+    background-color: rgb(13, 231, 243);
+    color: rgb(114, 87, 114);
+    box-shadow: 0 0 15px #455c73;
+}
+
+
+/* ===== SKILLS ===== */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.skill-box {
+    position: relative;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: scale(1.1);
+}
+
+.skill-icon {
+    height: 120px;
+    width: 120px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #4da6ff;
+    box-shadow: 0 0 15px #4da6ff;
+}
+
+.python {
+    background-image: url("https://img.icons8.com/color/480/python.png");
+}
+
+.sql {
+    background-image: url("https://cdn-icons-png.flaticon.com/512/4248/4248443.png");
+}
+
+.html {
+    background-image: url("https://cdn-icons-png.flaticon.com/512/732/732212.png");
+}
+
+.css {
+    background-image: url("https://cdn-icons-png.flaticon.com/512/732/732190.png");
+}
+
+.js {
+    background-image: url("https://cdn-icons-png.flaticon.com/512/5968/5968292.png");
+}
+
+.rating {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    /* opacity: 0; */
+    transition: 0.4s;
+    box-shadow: 0 0 10px #4da6ff;
+}
+
+.skill-box:hover .rating {
+    opacity: 1;
+    bottom: -35px;
+}
+
+#introduce6 {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    gap: 10px;
+}
+
+#introduce .contact1 {
+    font-size: 100px;
+    margin-bottom: 2px;
+    margin-top: -8px;
+    color: aqua
+}
+
+.contact1 input {
+    height: 50px;
+    width: 350px;
+}
+
+.contact1 textarea {
+    height: 100px;
+    width: 350px;
+}
+
+.contact1 button {
+    height: 50px;
+    width: 100px;
+    border-style: double;
+    background-color: aquamarine;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+    margin-top: 10px;
+}
+
+@media(max-width:768px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .skills {
+        flex-direction: column;
+        align-items: center;
+    }
+}
